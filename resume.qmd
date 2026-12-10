@@ -2,88 +2,72 @@
 layout: cv
 title: Isaac Newtons's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Trot Markle
+Tax Accountant, BYUI Student
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+<a href="LinkedIn">https://www.linkedin.com/in/trot-markle/</a>
 
+```{r}
+#| output: False
+#| Echo: False
+#| include: False
+
+library(tinytex)
+```
 
 ## Currently
 
-Standing on the shoulders of giants
+BYUI Student
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+1040s and OR 40
 
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+<b>Bachelor of Science – Accounting, Tax Emphasis</b>    Graduation: December 2026
+Brigham Young University-IdahoRexburg, ID
+Related Courses: Income Tax I and II, Accounting Information Systems, Spreadsheet Applications, Audit I, Managerial Accounting
 
 
+## Accounting & Finance Experience
 
-## Awards
+<b>Financial Administrative Assistant</b>    March 2026 -Present
+LexAdvisors, P.C. Chattanooga, TN 
+• Entered source documents, including W-2s and 1099s, onto general ledgers and verified resulting financial statements for 5 client entities.
+• Reconciled bank statements and prepared general journal and adjusting entries to produce accurate monthly financial documents.
+• Drafted federal and state tax extension forms and applied quarterly estimated tax payments across all 5 business entities.
 
-`2012`
-President, *Royal Society*, London, UK
+<b>Tax Intern</b>    January 2025 – April 2025
+McMullen, McPhee, & Company, LLC Elko, NV
+• Utilized Thomson Reuters CS to prepare over 100 Form 1040 returns during peak tax season, collaborating with senior preparers on farm, rental, and property tax returns.
+• Balanced general ledgers to bank statements using QuickBooks Online and QuickBooks Desktop, and computed depreciation on fixed assets within Thomson Reuters CS.
+• Researched evolving tax regulations using Wolters Kluwer to resolve discrepancies against prior-year returns.
+• Performed daily cash counts under dual control for the 39th annual Cowboy Poetry Gathering to ensure accuracy and internal control compliance.
 
-Associate, *French Academy of Science*, Paris, France
+## Additional Experience
+<b>Grounds Crew</b>    April 2024 – August 2024
+Brigham Young University-Idaho  Rexburg, ID
+• Led a 5-person team responsible for maintaining, diagnosing, and repairing irrigation and sprinkler systems spanning 200+ acres, including new installations, main water line work, and 25 emergency sprinkler repairs following an on-campus event.
 
+## Volunteer Experience
+<b>Full-time Volunteer Representative</b>    July 2020 – July 2022
+The Church of Jesus Christ of Latter-day Saints  Redmond, WA
+• Led weekly lessons and mentorship for hundreds of community members working toward personal goals, adapting strategies to individual needs.
+• Organized and tracked meeting minutes and action items across weekly training sessions for fellow volunteers, standardizing documentation to improve team efficiency.
+## Skills, Certifications & Achievements
 
+<b>Certifications</b>
+Intuit Academy Tax Preparation Certification • Intuit Bookkeeping Certification • Microsoft Office Specialist: Word Master
 
-## Publications
+<b>Skills</b>
+Thomson Reuters CS • 1040 Tax Preparation • Tableau • SQL • Microsoft Excel
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
+<b>Achievements</b>
+Eagle Scout: Planned and organized a clothing drive for flood victims.
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
