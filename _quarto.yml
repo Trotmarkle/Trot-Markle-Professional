@@ -1,22 +1,21 @@
-  project:
+project:
   type: website
   output-dir: docs
 
-execute: 
+execute:
   error: true
 
 website:
-  title: "DS350_website_template"
+  title: "Trot Markle - Data Science Portfolio"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - text: resume
-        menu: 
-          -href: resume.qmd
-          text: Resume
-     
+      - href: about.qmd
+        text: About
+      - href: resume.qmd
+        text: Resume
+
 format:
   html:
     theme:
@@ -28,7 +27,3 @@ format:
     code-line-numbers: true
 
 editor: source
-
-
-
-
