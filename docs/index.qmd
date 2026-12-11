@@ -1,0 +1,27 @@
+---
+title: "Trot Markle"
+subtitle: "Accounting and Data Science Portfolio"
+---
+
+## Welcome
+
+Welcome to my professional portfolio. My background is in
+accounting, taxation, and data analytics.
+
+This website showcases my technical skills, professional
+experience, and personal data science projects.
+
+## Technical Skills
+
+- Python
+- R
+- SQL
+- Excel
+- Data Visualization
+- Machine Learning
+- Financial Analysis
+
+## Professional Experience
+
+Visit my [Resume](resume.qmd) to learn more about my
+education and professional experience.
