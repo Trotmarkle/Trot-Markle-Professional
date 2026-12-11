@@ -300,9 +300,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Trot Markle",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "Welcome to my professional portfolio. My background is in accounting, taxation, and data analytics.\nThis website showcases my technical skills, professional experience, and personal data science projects."
   },
   {
     "objectID": "index.html#title-2-header",
@@ -363,5 +363,26 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Trot Markle",
+    "section": "",
+    "text": "Welcome to my professional portfolio. My background is in accounting, taxation, and data analytics.\nThis website showcases my technical skills, professional experience, and personal data science projects."
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Trot Markle",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nPython\nR\nSQL\nExcel\nData Visualization\nMachine Learning\nFinancial Analysis"
+  },
+  {
+    "objectID": "index.html#professional-experience",
+    "href": "index.html#professional-experience",
+    "title": "Trot Markle",
+    "section": "Professional Experience",
+    "text": "Professional Experience\nVisit my Resume to learn more about my education and professional experience."
   }
 ]
